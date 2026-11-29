@@ -12,7 +12,7 @@ This command-line program helps a student manage a monthly budget. Users record 
 | Batch | B.Tech CSE - Batch B47 |
 | Team Member 1 | Ayush Semwal |
 | Team Member 2 | Jaskirat Kaur |
-| Team Member 3 | Pritha Somwanshi |
+| Team Member 3 | Pritha Somvanshi |
 
 ## Problem Statement
 
